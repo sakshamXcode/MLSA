@@ -10,6 +10,21 @@ Made in 2023 at a hackathon of the Microsoft Learn Student Ambassadors at KIIT.
 
 This is the hackathon state and it is **not finished**. The start, win and lose screens and the hand tracker are set up. The tracing part, which decides if you win, is still missing.
 
+## How it works
+
+A webcam game, stopped at the end of the hackathon.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Cookie Cutter works: Hold up a finger, then Find the hand, then Follow the shape, then Win or lose"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Hold up a finger.** In front of the webcam. <sub>you</sub> [`main.py`](main.py)
+2. **Find the hand.** OpenCV and cvzone. <sub>Camera</sub> [`main.py`](main.py)
+3. **Follow the shape.** Trace the cookie, do not break it. <sub>Missing</sub> [`main.py`](main.py)
+4. **Win or lose.** Both screens are ready. <sub>screen</sub> [`main.py`](main.py)
+
+</details>
+
 ## Built with
 
 Python, OpenCV and cvzone (hand tracking).
